@@ -1,0 +1,3 @@
+export(apply_peticontrast)
+importFrom(stats,contrasts)
+importFrom(stats,"contrasts<-")

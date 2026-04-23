@@ -1,0 +1,7 @@
+530de011bf82fc7c5c4dd53575dbeac2 *DESCRIPTION
+da0146f642012d066d3b63b7711dde47 *LICENSE
+4e06fbff9303260717884add249b4404 *NAMESPACE
+11bf67fda149cae26fab25d934557c03 *R/apply_peticontrast.R
+27e6ffdd3b2074656878a00f7e5e05f9 *README.md
+6f310f0ac66795a2efc1e469ee39917e *man/apply_peticontrast.Rd
+6df5c0557ab645e6b24118ec427062ed *tests/testthat/test-apply_peticontrast.R
